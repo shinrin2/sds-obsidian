@@ -1,0 +1,319 @@
+{
+  "main": {
+    "id": "7c16c58aa32d3aa5",
+    "type": "split",
+    "children": [
+      {
+        "id": "d9610bcb484f5f36",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "78d2b98f6b61d4fd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "KVDPU SRAM 用量估算.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "KVDPU SRAM 用量估算"
+            }
+          },
+          {
+            "id": "70d00af759ce0d61",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sources/KVDPU V1 Simulator API 实例.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "KVDPU V1 Simulator API 实例"
+            }
+          },
+          {
+            "id": "dc1de87c497962d0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "KVDPU 全流程文档（汇总）.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "KVDPU 全流程文档（汇总）"
+            }
+          },
+          {
+            "id": "4f4f416ebab4bfc5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Genesis 申报材料.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Genesis 申报材料"
+            }
+          },
+          {
+            "id": "9b014d38d5c85f79",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "vLLM 存储侧接口阅读笔记 -- PUT GET Prefix.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "vLLM 存储侧接口阅读笔记 -- PUT GET Prefix"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f641b8254ebfa86d",
+    "type": "split",
+    "children": [
+      {
+        "id": "254c9125ad026e06",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "60e222dc1ca8f247",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "de4084cad8f68d98",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "skip_leading_tokens",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5dc9e37d23de0d39",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "5b2a4a35aa8fb005",
+            "type": "leaf",
+            "state": {
+              "type": "quiet-outline",
+              "state": {},
+              "icon": "lines-of-text",
+              "title": "Quiet Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 365.5
+  },
+  "right": {
+    "id": "eb91f739b2f16ea6",
+    "type": "split",
+    "children": [
+      {
+        "id": "3ad11d161e74623e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9c93c0c7ef468a8e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "KVDPU 全流程文档（汇总）.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for KVDPU 全流程文档（汇总）"
+            }
+          },
+          {
+            "id": "23da291a612adc47",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "lucide-ghost",
+              "title": "outgoing-link"
+            }
+          },
+          {
+            "id": "6bbbdabc72a24a72",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a2accf86c4e50dd6",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-ghost",
+              "title": "all-properties"
+            }
+          },
+          {
+            "id": "c242b4156d83ea0b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "KVDPU 全流程文档（汇总）.md",
+                "followCursor": true,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of KVDPU 全流程文档（汇总）"
+            }
+          },
+          {
+            "id": "4833c8d78cba0b3f",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 494.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "markdown-importer:Open format converter": false,
+      "zk-prefixer:Create new unique note": false,
+      "random-note:Open random note": false,
+      "workspaces:Manage workspace layouts": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "terminal:Open terminal": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "dc1de87c497962d0",
+  "lastOpenFiles": [
+    "Genesis 申报材料.md",
+    "CLAUDE.md",
+    "Weekly Plan.md",
+    "Sources/KVDPU V1 Simulator API 实例.md",
+    "DoE Genesis 申报笔记.md",
+    "Sources/DoE Genesis CIM 讨论整理 (AI draft).md",
+    "Sources/DoE Genesis Mission RFA DE-FOA-0003612 事实清单 (AI draft).md",
+    "KVDPU合集.pdf",
+    "Trading Dashboard 双模式数据架构与异步 Bug 模式.md",
+    "Lazy Load 链路与右向加载 Bug 分析.md",
+    "vLLM 存储侧接口阅读笔记 -- PUT GET Prefix.md",
+    "Weekly Plan 24c7a3ff359280f9842cfd56eadd4599.md",
+    "Sources/kvdpu_combined_v3.md",
+    "Sources/build_pdf_v3.py",
+    "Sources/add_table_borders.lua",
+    "KVDPU 全流程文档（汇总）.md",
+    "Sources/pdf_header.tex",
+    "Sources/kvdpu_combined_v2.md",
+    "Sources/build_pdf_v2.py",
+    "Sources/kvdpu_request_segment_session_architecture_schema.md",
+    "Sources/KVDPU_全流程文档.pdf",
+    "Sources/KVDPU 全流程对比 -- vLLM+LMCache vs KVDPU (AI draft).md",
+    "Sources/kvdpu_combined.md",
+    "Sources/build_pdf.py",
+    "LMCache 存储侧阅读笔记 -- 关键数据结构与 PUT GET 流向.md",
+    "Sources/vLLM_Data_Lifecycle.md",
+    "KVDPU SRAM 用量估算.md",
+    "Sources/KVDPU V1 Simulator API Schema.md",
+    "Sources/KVDPU_API实例_request_deque.md",
+    "Sources/lazy_load_code_path_trace (AI draft).md",
+    "Sources/LMCache 存储侧阅读笔记 -- 关键数据结构与 PUT GET 流向 (AI draft).md",
+    "KVDPU 基本假设 -- 用REQUEST换掉完整索引.md",
+    "KVDPU 里 segment 的三层计数模型.md",
+    "Attachments/pd.png",
+    "Attachments/image 3.png",
+    "Attachments/image 4.png",
+    "Attachments/image 2.png",
+    "Attachments/prefix_pt1.png",
+    "Attachments/image 1.png",
+    "Attachments/engine_constructor.png",
+    "Attachments/prefix_pt2.png",
+    "Attachments/image.png",
+    "Attachments/specdec_pt1.png",
+    "Templates/Bases/Movies.base",
+    "Templates/Bases/Products.base",
+    "Templates/Bases/Places.base"
+  ]
+}

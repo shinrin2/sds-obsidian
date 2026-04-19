@@ -1,0 +1,37 @@
+% Table styling with full grid borders
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{booktabs}
+
+% Row height
+\renewcommand{\arraystretch}{1.5}
+
+% (removed adjustbox - incompatible with longtable)
+
+% Override booktabs to draw hlines
+\renewcommand{\toprule}{\hline}
+\renewcommand{\midrule}{\hline}
+\renewcommand{\bottomrule}{\hline}
+\renewcommand{\endhead}{\hline}
+
+% Page header/footer with working TOC link
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyhead[R]{\small KVDPU 全流程文档}
+\fancyfoot[C]{\thepage}
+\fancyfoot[R]{\hyperlink{toc}{\small\color{blue} ↑ 回到目录}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% CJK line breaks
+\usepackage{xeCJK}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip = 0pt plus 1pt
+
+% Tighter lists
+\usepackage{enumitem}
+\setlist{nosep, leftmargin=1.5em}

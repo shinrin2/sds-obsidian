@@ -1,0 +1,3 @@
+- skills are not smart enough
+- not heuristic: 必须明确指出
+- not principled: 

@@ -1,0 +1,462 @@
+{
+  "Welcome.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 64
+      },
+      "to": {
+        "line": 5,
+        "ch": 64
+      }
+    },
+    "expandedKeys": []
+  },
+  "LMCache Single User 行为研究.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Readme.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Llm memory.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Robotics Levels of Autonomy 讲稿.md": {
+    "scroll": 166.70735677083334,
+    "cursor": {
+      "from": {
+        "line": 8,
+        "ch": 0
+      },
+      "to": {
+        "line": 8,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-2",
+      "item-2-4",
+      "item-2-10"
+    ]
+  },
+  "vLLM 存储侧接口阅读笔记 -- PUT GET Prefix.md": {
+    "scroll": 5.377232142857143,
+    "cursor": {
+      "from": {
+        "line": 32,
+        "ch": 11
+      },
+      "to": {
+        "line": 32,
+        "ch": 30
+      }
+    },
+    "expandedKeys": [
+      "item-1-0",
+      "item-3-2",
+      "item-2-1",
+      "item-2-9",
+      "item-1-8",
+      "item-3-10"
+    ]
+  },
+  "How I Should use Obsidian.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 0
+      },
+      "to": {
+        "line": 3,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/KVDPU_API实例_request_deque.md": {
+    "scroll": 2.851893095768374,
+    "cursor": {
+      "from": {
+        "line": 15,
+        "ch": 0
+      },
+      "to": {
+        "line": 15,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/kvdpu_request_segment_session_architecture_schema.md": {
+    "scroll": 111.43131510416667,
+    "cursor": {
+      "from": {
+        "line": 397,
+        "ch": 18
+      },
+      "to": {
+        "line": 397,
+        "ch": 18
+      }
+    },
+    "expandedKeys": []
+  },
+  "KVDPU 基本假设 -- 用REQUEST换掉完整索引.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 22,
+        "ch": 37
+      },
+      "to": {
+        "line": 22,
+        "ch": 37
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/Discussion with AI on CIM.md": {
+    "scroll": 1470.326171875,
+    "cursor": {
+      "from": {
+        "line": 1479,
+        "ch": 2
+      },
+      "to": {
+        "line": 1479,
+        "ch": 2
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/Inside vLLM Anatomy of a High-Throughput LLM Infer.md": {
+    "scroll": 761.5279943302622,
+    "cursor": {
+      "from": {
+        "line": 782,
+        "ch": 22
+      },
+      "to": {
+        "line": 782,
+        "ch": 22
+      }
+    },
+    "expandedKeys": []
+  },
+  "KVDPU SRAM 用量估算.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 179,
+        "ch": 18
+      },
+      "to": {
+        "line": 179,
+        "ch": 18
+      }
+    },
+    "expandedKeys": []
+  },
+  "Untitled.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 1,
+        "ch": 125
+      },
+      "to": {
+        "line": 1,
+        "ch": 125
+      }
+    },
+    "expandedKeys": []
+  },
+  "LMCache 存储侧阅读笔记 -- 关键数据结构与 PUT GET 流向.md": {
+    "scroll": 111.08984375,
+    "cursor": {
+      "from": {
+        "line": 122,
+        "ch": 0
+      },
+      "to": {
+        "line": 122,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/LMCache 存储侧阅读笔记 -- 关键数据结构与 PUT GET 流向 (AI draft).md": {
+    "scroll": 434.951171875,
+    "cursor": {
+      "from": {
+        "line": 448,
+        "ch": 2
+      },
+      "to": {
+        "line": 448,
+        "ch": 3
+      }
+    },
+    "expandedKeys": []
+  },
+  "KVDPU 里 segment 的三层计数模型.md": {
+    "scroll": 77.60886524822695,
+    "cursor": {
+      "from": {
+        "line": 90,
+        "ch": 123
+      },
+      "to": {
+        "line": 90,
+        "ch": 123
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/lazy_load_code_path_trace (AI draft).md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 14,
+        "ch": 0
+      },
+      "to": {
+        "line": 14,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/KVDPU V1 Simulator API Schema (AI draft).md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 152,
+        "ch": 27
+      },
+      "to": {
+        "line": 152,
+        "ch": 27
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/KVDPU V1 Simulator API Schema.md": {
+    "scroll": 94.56994047619048,
+    "cursor": {
+      "from": {
+        "line": 391,
+        "ch": 32
+      },
+      "to": {
+        "line": 391,
+        "ch": 32
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/KVDPU V1 Simulator API 实例 (AI draft).md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 164,
+        "ch": 18
+      },
+      "to": {
+        "line": 164,
+        "ch": 18
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/KVDPU V1 Simulator API 实例.md": {
+    "scroll": 58.460565476190474,
+    "cursor": {
+      "from": {
+        "line": 17,
+        "ch": 31
+      },
+      "to": {
+        "line": 17,
+        "ch": 31
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/vLLM_Data_Lifecycle.md": {
+    "scroll": 0.9344845099035043,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/KVDPU 全流程对比 -- vLLM+LMCache vs KVDPU (AI draft).md": {
+    "scroll": 8.665420560747664,
+    "cursor": {
+      "from": {
+        "line": 26,
+        "ch": 24
+      },
+      "to": {
+        "line": 26,
+        "ch": 24
+      }
+    },
+    "expandedKeys": []
+  },
+  "KVDPU 全流程文档（汇总）.md": {
+    "scroll": 40.3278687251491,
+    "cursor": {
+      "from": {
+        "line": 10,
+        "ch": 0
+      },
+      "to": {
+        "line": 10,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Weekly Plan.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Lazy Load 链路与右向加载 Bug 分析.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 0
+      },
+      "to": {
+        "line": 9,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Genesis 申报材料.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 15,
+        "ch": 49
+      },
+      "to": {
+        "line": 15,
+        "ch": 49
+      }
+    },
+    "expandedKeys": []
+  },
+  "DoE Genesis 申报笔记.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 10,
+        "ch": 44
+      },
+      "to": {
+        "line": 10,
+        "ch": 44
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/DoE Genesis Mission RFA DE-FOA-0003612 事实清单 (AI draft).md": {
+    "scroll": 182.96341085271317,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 0
+      },
+      "to": {
+        "line": 9,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "Sources/DoE Genesis CIM 讨论整理 (AI draft).md": {
+    "scroll": 821.0790408525755,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 0
+      },
+      "to": {
+        "line": 9,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "CLAUDE.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 1,
+        "ch": 0
+      },
+      "to": {
+        "line": 1,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  }
+}

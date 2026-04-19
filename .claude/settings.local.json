@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(obsidian help *)",
+      "Bash(pdftoppm -png -r 150 -f 1 -l 3 \"/Users/dingsen2/Documents/KVDPU 全流程文档（汇总）.pdf\" /tmp/kvdpu_obsidian_page)",
+      "Bash(ls /tmp/kvdpu_obsidian_page*.png)",
+      "Bash(python3 *)",
+      "Bash(pandoc Sources/kvdpu_combined_v2.md -o Sources/KVDPU_全流程文档.pdf --pdf-engine=xelatex -V 'mainfont=Songti SC' -V 'sansfont=PingFang SC' -V monofont=Menlo -V 'CJKmainfont=Songti SC' -V geometry:a4paper,margin=2cm -V fontsize=10pt -V colorlinks=true -V linkcolor=blue -V urlcolor=blue --highlight-style=tango -H Sources/pdf_header.tex --columns=200)",
+      "Bash(pandoc Sources/kvdpu_combined_v2.md -o Sources/KVDPU_全流程文档.pdf --pdf-engine=xelatex --lua-filter=Sources/add_table_borders.lua -V 'mainfont=Songti SC' -V 'sansfont=PingFang SC' -V monofont=Menlo -V 'CJKmainfont=Songti SC' -V geometry:a4paper,margin=2cm -V fontsize=10pt -V colorlinks=true -V linkcolor=blue -V urlcolor=blue --highlight-style=tango -H Sources/pdf_header.tex --columns=200)",
+      "Bash(pdftoppm *)",
+      "Bash(pandoc Sources/kvdpu_combined_v3.md -o Sources/KVDPU_全流程文档.pdf --pdf-engine=xelatex --lua-filter=Sources/add_table_borders.lua -V 'mainfont=Songti SC' -V 'sansfont=PingFang SC' -V monofont=Menlo -V 'CJKmainfont=Songti SC' -V geometry:a4paper,margin=2cm -V fontsize=10pt -V colorlinks=true -V linkcolor=blue -V urlcolor=blue --highlight-style=tango -H Sources/pdf_header.tex --columns=200)",
+      "Bash(pandoc Sources/kvdpu_combined_v3.md -o Sources/KVDPU_全流程文档.pdf --pdf-engine=xelatex --lua-filter=Sources/add_table_borders.lua -V 'mainfont=Songti SC' -V 'sansfont=PingFang SC' -V monofont=Menlo -V 'CJKmainfont=Songti SC' -V geometry:a4paper,margin=1.8cm -V fontsize=10pt -V colorlinks=true -V linkcolor=blue -V urlcolor=blue --highlight-style=tango -H Sources/pdf_header.tex --columns=200)",
+      "Bash(pandoc Sources/kvdpu_combined_v3.md -o /Users/dingsen2/Desktop/KVDPU_FINAL.pdf --pdf-engine=xelatex --lua-filter=Sources/add_table_borders.lua -V 'mainfont=Songti SC' -V 'sansfont=PingFang SC' -V monofont=Menlo -V 'CJKmainfont=Songti SC' -V geometry:a4paper,margin=1.8cm -V fontsize=10pt -V colorlinks=true -V linkcolor=blue -V urlcolor=blue --highlight-style=tango -H Sources/pdf_header.tex --columns=200)"
+    ]
+  }
+}

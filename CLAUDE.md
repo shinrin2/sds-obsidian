@@ -1,0 +1,1 @@
+- 记笔记之前，请你务必阅读 [[笔记原则与 AI 协作准则]] 和 [[How I Should use Obsidian]] 和 [[Don't delegate understanding]]
